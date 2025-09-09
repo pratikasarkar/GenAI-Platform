@@ -1,0 +1,36 @@
+{
+  "template_name": "entity_extraction",
+  "total_tests": 3,
+  "passed": 3,
+  "failed": 0,
+  "pass_rate": 100.0,
+  "total_execution_time": 4.987342119216919,
+  "average_execution_time": 1.6624473730723064,
+  "results": [
+    {
+      "test_name": "Simple entity extraction",
+      "passed": true,
+      "actual_output": "{\n    \"PER\": [\"John Smith\", \"Sarah Chen\"],\n    \"ORG\": [\"Microsoft\", \"Google\"],\n    \"LOC\": [],\n    \"DATE\": [\"tomorrow\"],\n    \"MONEY\": [],\n    \"PERCENT\": [],\n    \"PROD\": [],\n    \"EVENT\": []\n}",
+      "expected_output": "['John Smith', 'Microsoft', 'Sarah Chen', 'Google']",
+      "execution_time": 2.9990952014923096,
+      "error": null
+    },
+    {
+      "test_name": "Date extraction",
+      "passed": true,
+      "actual_output": "{\n    \"PER\": [],\n    \"ORG\": [],\n    \"LOC\": [\"San Francisco\"],\n    \"DATE\": [\"January 15, 2024\"],\n    \"MONEY\": [],\n    \"PERCENT\": [],\n    \"PROD\": [],\n    \"EVENT\": [\"conference\"]\n}",
+      "expected_output": "['January 15, 2024', 'San Francisco']",
+      "execution_time": 1.0407967567443848,
+      "error": null
+    },
+    {
+      "test_name": "Money extraction",
+      "passed": true,
+      "actual_output": "{\n    \"PER\": [],\n    \"ORG\": [],\n    \"LOC\": [],\n    \"DATE\": [],\n    \"MONEY\": [\"$2.5 million\"],\n    \"PERCENT\": [\"10%\"],\n    \"PROD\": [],\n    \"EVENT\": []\n}",
+      "expected_output": "['$2.5 million', '10%']",
+      "execution_time": 0.9474501609802246,
+      "error": null
+    }
+  ],
+  "timestamp": "2025-09-09T23:29:21.122313"
+}
